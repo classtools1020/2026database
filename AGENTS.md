@@ -30,6 +30,26 @@ Codex基本功 EP09 / EP09.5 / EP11 / EP12 的實作工作目錄：
 - 所有回應、文件皆使用**繁體中文**
 - 修改前先確認計畫，優先保留原有資料結構
 
+## 專案入口與同步流程
+- 主要工作目錄：`G:\我的雲端硬碟\2026database\`
+- GitHub repo：https://github.com/mathruffian-dot/2026database
+- 預設 branch：`master`
+- GitHub Pages：https://mathruffian-dot.github.io/2026database/
+- Obsidian vault：`G:\我的雲端硬碟\teacher-vault\`
+- 專案駕駛艙：`2026database/專案工作流程.md`
+- Firebase 專案：`classtools1019`
+
+開工時：
+- 使用本機全域 `startup` 流程（功能對應 #07 的 `startup-sync`）
+- 讀本檔與 Obsidian 專案駕駛艙
+- 檢查 Git 狀態與遠端差異，不自動 pull
+
+收工時：
+- 使用本機全域 `shutdown` 流程（功能對應 #07 的 `shutdown-sync`）
+- 更新 Obsidian 專案駕駛艙
+- 只提交本次相關檔案，確認後再 commit + push
+- 只有固定規則、路徑或專案邊界改變時才更新本檔
+
 ## Obsidian 關聯資料
 以下 Obsidian 筆記可作為佐證素材，路徑相對於 vault 根目錄：
 - `創作庫/Codex基本功EP09 - Supabase資料庫懶人包.md` — EP09 腳本（已發布）
@@ -66,12 +86,12 @@ Codex基本功 EP09 / EP09.5 / EP11 / EP12 的實作工作目錄：
 
 ## Firebase 專案資訊
 
-### my-teaching-tools（Firebase 文字雲，EP09.5）
-- 專案 ID：`my-teaching-tools`
+### classtools1019（Firebase 教學工具）
+- 專案 ID：`classtools1019`
 - Region：`asia-east1` (Taiwan)
 - 集合：`wordcloud_words`（word, created_at）
 - Security Rules：白名單模式，wordcloud_words 公開可讀寫，其他禁止
-- Web App：`1:257256401647:web:9db61fe50e7f22274cc91a`
+- Web App：`1:402119556579:web:e0bace85a3454fb88eb4d6`
 - 網頁：https://mathruffian-dot.github.io/2026database/wordcloud-firebase.html
 
 ## 架構決策（彩排後確定）
@@ -168,7 +188,7 @@ Codex基本功 EP09 / EP09.5 / EP11 / EP12 的實作工作目錄：
 | 平台 | 路徑 / 位置 | 用途 |
 |------|-------------|------|
 | Google Drive | `G:\我的雲端硬碟\2026database\` | 主要工作目錄，Codex 直接讀寫 |
-| Obsidian | `2026database/` | 第二大腦，佐證素材與草稿撰寫 |
+| Obsidian | `G:\我的雲端硬碟\teacher-vault\2026database\` | 第二大腦，佐證素材、進度與草稿撰寫 |
 | GitHub | `mathruffian-dot/2026database` | 版本控制與備份（公開 repo） |
 
 ## 工作注意事項

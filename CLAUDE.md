@@ -66,12 +66,12 @@ Claude基本功 EP09 / EP09.5 / EP11 / EP12 的實作工作目錄：
 
 ## Firebase 專案資訊
 
-### my-teaching-tools（Firebase 文字雲，EP09.5）
-- 專案 ID：`my-teaching-tools`
+### classtools1019（Firebase 教學工具）
+- 專案 ID：`classtools1019`
 - Region：`asia-east1` (Taiwan)
 - 集合：`wordcloud_words`（word, created_at）
 - Security Rules：白名單模式，wordcloud_words 公開可讀寫，其他禁止
-- Web App：`1:257256401647:web:9db61fe50e7f22274cc91a`
+- Web App：`1:402119556579:web:e0bace85a3454fb88eb4d6`
 - 網頁：https://mathruffian-dot.github.io/2026database/wordcloud-firebase.html
 
 ## 架構決策（彩排後確定）
